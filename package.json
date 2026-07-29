@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@capacitor/cli": "^8.4.2"
+  },
+  "dependencies": {
+    "@capacitor/ios": "^8.4.2"
+  }
+}

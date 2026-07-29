@@ -1,0 +1,5 @@
+{
+  "appId": "com.example.mqttchat",
+  "appName": "MQTT Chat",
+  "webDir": "www"
+}
