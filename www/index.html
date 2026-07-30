@@ -291,7 +291,7 @@
         document.getElementById("myId").textContent = clientId;
 
         // 2. WebSocket으로 MQTT 브로커 연결
-        const client = mqtt.connect("ws://" + window.location.hostname + ":9001", { clientId: clientId });
+        const client = mqtt.connect("ws://192.168.1.200:9001", { clientId: clientId });
         
 
         // 로그 출력 함수
