@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.mymqttapp",
+  "appName": "my-mqtt-app",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

@@ -11,6 +11,7 @@ workflows:
       - name: Install dependencies
         script: |
           npm install
+          npm install @capacitor/ios
       - name: Capacitor Add and Sync
         script: |
           chmod +x node_modules/.bin/*
