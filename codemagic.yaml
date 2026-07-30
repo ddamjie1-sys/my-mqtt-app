@@ -11,9 +11,10 @@ workflows:
       - name: Install dependencies
         script: |
           npm install
-      - name: Capacitor Sync
+      - name: Capacitor Add and Sync
         script: |
           chmod +x node_modules/.bin/*
+          npx cap add ios || true
           npx cap sync ios
       - name: Build iOS App
         script: |
