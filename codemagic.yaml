@@ -21,6 +21,6 @@ workflows:
         script: |
           cd ios/App
           pod install
-          xcodebuild -workspace App.xcworkspace -scheme App -configuration Release -archivePath build/App.xcarchive archive
+          xcodebuild -workspace App.xcworkspace -scheme App -configuration Release CODE_SIGNING_ALLOWED=NO archive -archivePath build/App.xcarchive
     artifacts:
-      - build/App.xcarchive
+      - ios/App/build/App.xcarchive
